@@ -10,3 +10,10 @@ dist/
 .DS_Store
 Thumbs.db
 
+.vs/
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
